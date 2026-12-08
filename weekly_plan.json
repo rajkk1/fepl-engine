@@ -24,8 +24,8 @@
         "element_type": 3,
         "team": 16,
         "cost": 11.6,
-        "xp": 6.22,
-        "p_play": 0.9520505868429014,
+        "xp": 6.11,
+        "p_play": 0.9378429850253718,
         "is_captain": true,
         "is_vice_captain": false,
         "now_cost": 11.6,
@@ -142,8 +142,8 @@
             "element_type": 3,
             "team": 16,
             "cost": 11.6,
-            "xp": 6.22,
-            "p_play": 0.9520505868429014,
+            "xp": 6.11,
+            "p_play": 0.9378429850253718,
             "is_captain": true,
             "is_vice_captain": false,
             "now_cost": 11.6,
@@ -243,9 +243,9 @@
             "status": "a"
         }
     ],
-    "expected_score": 61.76,
+    "expected_score": 61.68,
     "remaining_bank": 0.4,
     "degraded": false,
     "fixture_model": "market_odds",
-    "generated_at": "2026-12-08T01:19:30+00:00"
+    "generated_at": "2026-12-08T23:08:35+00:00"
 }
